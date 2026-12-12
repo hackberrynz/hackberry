@@ -1,7 +1,7 @@
 const domain = "hackberry.nz";
 const url = `https://${domain}`;
-const start = new Date("2027-02-27T08:30:00+13:00");
-const end = new Date("2027-02-27T20:30:00+13:00");
+const start = new Date("2027-03-06T08:30:00+13:00");
+const end = new Date("2027-03-06T20:30:00+13:00");
 const hours = 12;
 
 // event details
@@ -70,31 +70,31 @@ export const schedule = [
 		icon: "lucide:door-open",
 	},
 	{
-		start: new Date("2027-02-27T09:00:00+13:00"),
+		start: new Date("2027-03-06T09:00:00+13:00"),
 		title: "Kickoff",
 		desc: "Challenge reveal and team forming",
 		icon: "lucide:rocket",
 	},
 	{
-		start: new Date("2027-02-27T09:30:00+13:00"),
+		start: new Date("2027-03-06T09:30:00+13:00"),
 		title: "Beginner Workshop",
 		desc: "Get started",
 		icon: "lucide:face-grinning",
 	},
 	{
-		start: new Date("2027-02-27T12:30:00+13:00"),
+		start: new Date("2027-03-06T12:30:00+13:00"),
 		title: "Lunch",
 		desc: "Take a break",
 		icon: "lucide:grape",
 	},
 	{
-		start: new Date("2027-02-27T17:30:00+13:00"),
+		start: new Date("2027-03-06T17:30:00+13:00"),
 		title: "Dinner",
 		desc: "Take another break",
 		icon: "lucide:pizza",
 	},
 	{
-		start: new Date("2027-02-27T19:00:00+13:00"),
+		start: new Date("2027-03-06T19:00:00+13:00"),
 		title: "Demos and judging",
 		desc: "Stop coding and share your work",
 		icon: "lucide:podium",
