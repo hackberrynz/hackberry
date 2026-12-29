@@ -1,0 +1,33 @@
+---
+import { Picture } from "astro:assets";
+import MapImage from "../assets/map.webp";
+import HSection from "../components/HSection.astro";
+---
+
+<HSection id="mission" title="Mission">
+	<div class="lg:grid lg:grid-cols-2 lg:gap-10">
+		<div class="h-full w-full my-10 lg:my-0">
+			<Picture
+				src={MapImage}
+				alt={"Map of Tauranga"}
+				formats={["avif", "webp"]}
+				fallbackFormat="jpeg"
+				widths={[361, 651, 925, 1400, 1850, 2560]}
+				sizes="(min-width: 1024px) 80vw, 90vw"
+				loading="eager"
+				fetchpriority="high"
+				decoding="async"
+				class="w-full h-full object-cover object-[50%_20%]"
+			/>
+		</div>
+		<div class="space-y-8">
+			<p class="text-xl">
+				Our goal is to create opportunities in tech for high-schoolers in and
+				around Tauranga. We want to make the subject accessible for everyone,
+				regardless of their background, financial circumstances, or previous
+				experience with technology, and support those who are already passionate
+				about technology.
+			</p>
+		</div>
+	</div>
+</HSection>
