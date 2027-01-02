@@ -1,6 +1,7 @@
 ---
 const { heading, subheading } = Astro.props;
 
+import { Icon } from "astro-icon/components";
 import { event } from "../data/data.ts";
 ---
 
@@ -28,12 +29,21 @@ import { event } from "../data/data.ts";
 					<h2 class="text-[4.5vw] lg:text-5xl leading-tight">
 						{subheading}
 					</h2>
-					<a
-						class="btn btn-accent md:btn-lg mt-3 md:mt-4 shadow-lg"
-						href={event.signUp}
-					>
-						Sign Up! <span class="opacity-50">↵</span>
-					</a>
+					<div class="flex flex-wrap gap-3 mt-3 md:mt-4">
+						<a
+							class="btn btn-accent md:btn-lg mt-3 md:mt-4 shadow-lg"
+							href={event.signUp}
+						>
+							Sign Up! <span class="opacity-50">↵</span>
+						</a>
+						<a
+							class="btn btn-primary md:btn-lg mt-3 md:mt-4 shadow-lg"
+							href="/support"
+						>
+							{"Support Us "}
+							<Icon name="lucide:heart" class="inline align-[-0.125em]" />
+						</a>
+					</div>
 				</div>
 			</div>
 		</div>

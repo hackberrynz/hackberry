@@ -4,12 +4,9 @@ import { event } from "../data/data.ts";
 
 const links = [
 	{ href: "#about", label: "About" },
-	{ href: "#mission", label: "Mission" },
-	{ href: "#event", label: "What To Expect" },
-	{ href: "#faq", label: "FAQ" },
 	{ href: "#team", label: "Our Team" },
-	{ href: "#sponsors", label: "Sponsors" },
 	{ href: "#contact", label: "Contact" },
+	{ href: "/support", label: "Support Us" },
 ];
 ---
 
@@ -24,7 +21,7 @@ const links = [
 		</a>
 
 		<div class="collapse-title navbar">
-			<div class="navbar-start">
+			<div class="navbar-start w-auto shrink-0">
 				<!-- open button: hidden while the menu is open -->
 				<a
 					href="#mobile-menu"
@@ -74,7 +71,7 @@ const links = [
 					{event.name}
 				</a>
 			</div>
-			<div class="navbar-center hidden lg:flex">
+			<div class="navbar-end hidden w-auto flex-1 min-w-0 lg:flex">
 				<ul class="menu menu-horizontal px-1">
 					{links.map((link) => (
 						<li>
@@ -85,7 +82,6 @@ const links = [
 					))}
 				</ul>
 			</div>
-			<div class="navbar-end"></div>
 		</div>
 
 		<div class="collapse-content lg:hidden z-1">
